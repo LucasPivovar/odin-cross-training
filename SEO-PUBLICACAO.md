@@ -1,7 +1,16 @@
 # Publicação e busca
 
-Sem domínio definido, canonical, og:url, URLs absolutas de imagem e sitemap ficam pendentes para evitar indexar um endereço incorreto. Ao publicar, configure esses campos com o domínio HTTPS real, gere sitemap.xml e informe sua URL no robots.txt. Valide os dados estruturados no Rich Results Test e cadastre o domínio no Google Search Console para solicitar indexação.
+O endereço principal é https://www.academiaspartans.com.br/. Canonical, og:url, imagens sociais e dados estruturados usam esse domínio HTTPS. O domínio sem www deve continuar redirecionando para www na Vercel.
 
-Botão de avaliação abre o perfil da academia no Maps. Para abrir diretamente o formulário, substituir pelo link oficial de solicitar avaliações do Perfil da Empresa (ou link com Place ID confirmado).
+Após o deploy:
 
-Dados estruturados HealthClub incluem nome, endereço, telefone e horários. Sem marcação de estrelas próprias para resultados enriquecidos, conforme orientações do Google. Não há garantia de posição nas buscas.
+1. Confirme que a página inicial, /robots.txt e /sitemap.xml estão acessíveis no domínio principal.
+2. Envie https://www.academiaspartans.com.br/sitemap.xml na seção Sitemaps do Google Search Console.
+3. Inspecione a página inicial, confira a URL canônica selecionada pelo Google e solicite indexação após a atualização.
+4. Valide os dados estruturados no Rich Results Test e mantenha endereço, telefone e horários iguais aos do Perfil da Empresa no Google.
+
+O sitemap contém apenas a página inicial: as seções com # são partes da mesma página. Não há garantia de indexação, prazo ou posição nas buscas.
+
+Botão de avaliação abre uma busca no Maps. Para abrir diretamente o formulário, substituir pelo link oficial de solicitar avaliações do Perfil da Empresa (ou link com Place ID confirmado).
+
+Dados estruturados HealthClub incluem nome, URL, imagens, endereço, telefone e horários. Sem marcação de estrelas próprias para resultados enriquecidos.
