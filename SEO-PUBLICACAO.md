@@ -17,7 +17,7 @@ Dados estruturados HealthClub incluem nome, URL, imagens, endereço, telefone e 
 
 ## Favicon
 
-Favicon com capacete espartano nas cores da marca: favicon.svg, favicon.ico (16, 32 e 48 px), favicon-96x96.png e apple-touch-icon.png (180 px). As referências estão no head do index.html. Publique todos esses arquivos na raiz junto com o HTML. A exibição no Google depende de novo rastreamento e não é garantida.
+Favicon com capacete espartano nas cores da marca: favicon.webp (256 px), favicon.ico (48 px), favicon-96x96.png e apple-touch-icon.png (180 px). As referências estão no head do index.html. Publique todos esses arquivos na raiz junto com o HTML. A exibição no Google depende de novo rastreamento e não é garantida.
 
 ## Diagnóstico em 26/11/2026
 
