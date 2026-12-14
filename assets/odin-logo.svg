@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 270" fill="none" role="img" aria-label="Logo Odin Cross Training">
+  <!-- Barbell Shaft -->
+  <g fill="#F5F2EA">
+    <!-- Left shaft -->
+    <rect x="34" y="69" width="118" height="7" rx="2" />
+    <!-- Right shaft -->
+    <rect x="268" y="69" width="118" height="7" rx="2" />
+
+    <!-- Left Weight Plates (4 graduated plates matching real logo) -->
+    <rect x="108" y="34" width="9" height="77" rx="3" />
+    <rect x="94" y="42" width="8.5" height="61" rx="3" />
+    <rect x="81" y="50" width="8" height="45" rx="3" />
+    <rect x="69" y="57" width="7" height="31" rx="2.5" />
+    <!-- Left collar -->
+    <rect x="122" y="62" width="7" height="21" rx="2" />
+
+    <!-- Right Weight Plates (4 graduated plates matching real logo) -->
+    <rect x="303" y="34" width="9" height="77" rx="3" />
+    <rect x="317.5" y="42" width="8.5" height="61" rx="3" />
+    <rect x="331" y="50" width="8" height="45" rx="3" />
+    <rect x="344" y="57" width="7" height="31" rx="2.5" />
+    <!-- Right collar -->
+    <rect x="291" y="62" width="7" height="21" rx="2" />
+
+    <!-- Winged Norse Helmet (Odin) -->
+    <!-- Left Wing -->
+    <path d="M188 45 C168 38 152 24 144 10 C158 17 171 24 189 28 Z" />
+    <path d="M185 53 C166 49 154 39 147 28 C160 34 172 39 186 42 Z" />
+    <path d="M184 60 C169 58 159 52 154 44 C164 48 174 51 184 53 Z" />
+    <!-- Right Wing -->
+    <path d="M232 45 C252 38 268 24 276 10 C262 17 249 24 231 28 Z" />
+    <path d="M235 53 C254 49 266 39 273 28 C260 34 248 39 234 42 Z" />
+    <path d="M236 60 C251 58 261 52 266 44 C256 48 246 51 236 53 Z" />
+
+    <!-- Helmet Crown & Dome -->
+    <path d="M184 64 C184 39 195 25 210 25 C225 25 236 39 236 64 Z" />
+    <!-- Helmet Rim & Nasal Guard (cutout dark details) -->
+    <path d="M182 61 H238 V68 H214 V85 H206 V68 H182 Z" fill="#14181B" />
+    <path d="M184 62 H236 V66 H213 V83 H207 V66 H184 Z" fill="#E67E00" />
+
+    <!-- Fierce Eyes -->
+    <path d="M193 74 L203 77 L195 79 Z" fill="#F5F2EA" />
+    <path d="M227 74 L217 77 L225 79 Z" fill="#F5F2EA" />
+
+    <!-- Mustache & Full Braided Viking Beard -->
+    <path d="M182 78 C182 96 190 114 210 126 C230 114 238 96 238 78 L228 84 C224 91 217 95 210 95 C203 95 196 91 192 84 Z" />
+    <!-- Beard Texture Grooves -->
+    <path d="M196 94 L201 114 M210 97 L210 121 M224 94 L219 114" stroke="#14181B" stroke-width="3.2" stroke-linecap="round" />
+  </g>
+
+  <!-- ODIN Wordmark with Solar Cross "O" -->
+  <g stroke="#F5F2EA" fill="none">
+    <!-- Solar Cross O -->
+    <circle cx="88" cy="202" r="44" stroke-width="8" />
+    <line x1="88" y1="146" x2="88" y2="258" stroke-width="7.5" stroke-linecap="square" />
+    <line x1="32" y1="202" x2="144" y2="202" stroke-width="7.5" stroke-linecap="square" />
+  </g>
+
+  <!-- Sharp Classical Serif "DIN" -->
+  <text
+    x="154"
+    y="239"
+    fill="#F5F2EA"
+    font-family="Cinzel, Georgia, serif"
+    font-size="112"
+    font-weight="600"
+    letter-spacing="10"
+  >DIN</text>
+</svg>
